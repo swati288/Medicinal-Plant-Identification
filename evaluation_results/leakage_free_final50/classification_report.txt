@@ -1,0 +1,46 @@
+               precision    recall  f1-score   support
+
+     Aloevera       0.97      1.00      0.99        33
+         Amla       1.00      1.00      1.00        29
+ Amruta_Balli       1.00      1.00      1.00        29
+        Arali       1.00      1.00      1.00        29
+       Ashoka       1.00      1.00      1.00        29
+  Ashwagandha       1.00      1.00      1.00        29
+      Avacado       1.00      1.00      1.00        29
+       Bamboo       1.00      1.00      1.00        29
+       Basale       0.97      1.00      0.98        29
+        Betel       0.97      1.00      0.98        30
+    Betel_Nut       1.00      1.00      1.00        29
+       Brahmi       0.97      1.00      0.98        29
+       Castor       1.00      1.00      1.00        32
+   Curry_Leaf       1.00      1.00      1.00        29
+   Doddapatre       1.00      1.00      1.00        29
+         Ekka       1.00      1.00      1.00        29
+       Ganike       0.92      1.00      0.96        23
+        Gauva       1.00      1.00      1.00        29
+     Geranium       0.97      0.97      0.97        29
+        Henna       1.00      0.97      0.98        30
+     Hibiscus       0.97      1.00      0.99        33
+        Honge       1.00      1.00      1.00        29
+      Insulin       1.00      1.00      1.00        29
+      Jasmine       1.00      0.97      0.99        37
+        Lemon       0.97      1.00      0.98        29
+  Lemon_grass       1.00      1.00      1.00        29
+        Mango       1.00      1.00      1.00        29
+         Mint       1.00      0.97      0.98        31
+     Nagadali       1.00      0.93      0.97        30
+         Neem       1.00      1.00      1.00        29
+ Nithyapushpa       1.00      1.00      1.00        29
+        Nooni       1.00      1.00      1.00        29
+      Pappaya       1.00      1.00      1.00        29
+       Pepper       1.00      1.00      1.00        29
+  Pomegranate       1.00      1.00      1.00        29
+Raktachandini       1.00      1.00      1.00        29
+         Rose       1.00      1.00      1.00        34
+       Sapota       1.00      1.00      1.00        29
+       Tulasi       1.00      0.90      0.95        29
+   Wood_sorel       1.00      1.00      1.00        29
+
+     accuracy                           0.99      1183
+    macro avg       0.99      0.99      0.99      1183
+ weighted avg       0.99      0.99      0.99      1183

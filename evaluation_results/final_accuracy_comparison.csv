@@ -1,0 +1,5 @@
+Evaluation,Accuracy,Images
+Internal Validation,99.24,5945
+Real-Test Images,32.47,154
+CIMPD,16.12,2674
+BD-MediFlora-22,7.9,785

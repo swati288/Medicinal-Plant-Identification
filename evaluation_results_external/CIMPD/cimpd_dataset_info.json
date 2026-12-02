@@ -1,0 +1,29 @@
+{
+    "dataset": "CIMPD",
+    "dataset_path": "/kaggle/input/datasets/satyamtomar08/indian-medicinal-plant-dataset",
+    "total_evaluated_images": 2674,
+    "classes": [
+        "Ashoka",
+        "Bamboo",
+        "Curry_Leaf",
+        "Gauva",
+        "Hibiscus",
+        "Lemon",
+        "Mint",
+        "Pappaya",
+        "Rose",
+        "Tulasi"
+    ],
+    "images_per_class": {
+        "Curry_Leaf": 600,
+        "Tulasi": 554,
+        "Ashoka": 346,
+        "Mint": 239,
+        "Rose": 204,
+        "Gauva": 188,
+        "Lemon": 171,
+        "Hibiscus": 166,
+        "Pappaya": 104,
+        "Bamboo": 102
+    }
+}

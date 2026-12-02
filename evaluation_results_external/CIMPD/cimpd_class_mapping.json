@@ -1,0 +1,41 @@
+{
+    "Ashoka": [
+        "Ashok.H",
+        "Ashok.U"
+    ],
+    "Bamboo": [
+        "Bamboo.U"
+    ],
+    "Curry_Leaf": [
+        "Curry.H",
+        "Curry.U",
+        "curry.H"
+    ],
+    "Gauva": [
+        "Guava.H",
+        "Guava.U"
+    ],
+    "Hibiscus": [
+        "Hibiscus.U",
+        "hibiscus.H",
+        "hibiscus.U"
+    ],
+    "Lemon": [
+        "Lemon.H",
+        "Lemon.U"
+    ],
+    "Mint": [
+        "Mint.H"
+    ],
+    "Pappaya": [
+        "Papaya.H"
+    ],
+    "Rose": [
+        "Rose.H",
+        "Rose.U"
+    ],
+    "Tulasi": [
+        "Tulsi.H",
+        "Tulsi.U"
+    ]
+}

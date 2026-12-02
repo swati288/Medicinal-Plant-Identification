@@ -1,0 +1,11 @@
+true_class,Total_Images,Correct_Predictions,Accuracy_Percent
+Ashoka,346,248,71.67630057803468
+Mint,239,155,64.85355648535564
+Tulasi,554,28,5.054151624548736
+Bamboo,102,0,0.0
+Curry_Leaf,600,0,0.0
+Gauva,188,0,0.0
+Lemon,171,0,0.0
+Hibiscus,166,0,0.0
+Pappaya,104,0,0.0
+Rose,204,0,0.0

@@ -1,0 +1,80 @@
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Datasets and test images
+dataset/
+real_test/
+data/
+External_Dataset_1/
+
+# Model checkpoints
+models/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+
+# Pretrained model cache
+**/vit-base-patch16-224-in21k/
+
+# Backup files and folders
+backup_before_*/
+**/*backup*
+**/*_backup_*
+*.bak
+*.old
+
+# Generated test outputs
+app/batch_test_results/
+app/hybrid_test_output/
+app/yolo_test_output/
+
+# Runtime files
+app/prediction_history.json
+app/uploads/*
+!app/uploads/.gitkeep
+app/static/uploads/*
+!app/static/uploads/.gitkeep
+
+# Python temporary files
+.ipynb_checkpoints/
+*.log
+*.tmp
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary project listing
+project_structure.txt
+
+# Empty or unused folders
+README_old/
+notebook/
+paper/
+report/
+resultes/
+screenshort/
+
+
+# Duplicate and empty evaluation results
+evaluation_results_correct/
+evaluation_results_external/External_Dataset_1/
+
+
+# Older and duplicate evaluation outputs
+evaluation_results/leakage_free/
+evaluation_results/leakage_free_continued/
+evaluation_results/real_test_predictions.csv

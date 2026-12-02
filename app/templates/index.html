@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Medicinal Plant Identification
+    </title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+
+            margin: 0;
+
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #eef8f0,
+                    #f7fbf8
+                );
+
+            color: #1f2937;
+        }
+
+        .container {
+
+            width: 92%;
+
+            max-width: 1000px;
+
+            margin: 40px auto;
+        }
+
+        .header {
+
+            text-align: center;
+
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+
+            margin-bottom: 8px;
+
+            color: #166534;
+        }
+
+        .header p {
+
+            color: #64748b;
+
+            font-size: 17px;
+        }
+
+        .card {
+
+            background: white;
+
+            border-radius: 18px;
+
+            padding: 30px;
+
+            margin-bottom: 25px;
+
+            box-shadow:
+                0 8px 30px
+                rgba(0, 0, 0, 0.08);
+        }
+
+        .upload-area {
+
+            text-align: center;
+
+            padding: 20px;
+        }
+
+        .upload-area input {
+
+            margin: 15px 0;
+
+            padding: 12px;
+
+            width: 100%;
+
+            max-width: 500px;
+        }
+
+        button {
+
+            background: #15803d;
+
+            color: white;
+
+            border: none;
+
+            padding: 13px 25px;
+
+            border-radius: 8px;
+
+            cursor: pointer;
+
+            font-size: 16px;
+
+            margin: 5px;
+        }
+
+        button:hover {
+
+            background: #166534;
+        }
+
+        #captureButton {
+
+            background: #2563eb;
+        }
+
+        #captureButton:hover {
+
+            background: #1d4ed8;
+        }
+
+        .preview {
+
+            text-align: center;
+
+            margin-top: 20px;
+        }
+
+        .preview img {
+
+            max-width: 450px;
+
+            max-height: 400px;
+
+            border-radius: 12px;
+
+            object-fit: contain;
+
+            box-shadow:
+                0 5px 20px
+                rgba(0, 0, 0, 0.12);
+        }
+
+        .result {
+
+            display: none;
+        }
+
+        .plant-name {
+
+            color: #166534;
+
+            font-size: 32px;
+
+            margin-bottom: 5px;
+        }
+
+        .scientific-name {
+
+            font-style: italic;
+
+            color: #64748b;
+
+            font-size: 20px;
+
+            margin-bottom: 15px;
+        }
+
+        .confidence {
+
+            display: inline-block;
+
+            padding: 8px 14px;
+
+            border-radius: 20px;
+
+            background: #dcfce7;
+
+            color: #166534;
+
+            font-weight: bold;
+
+            margin-bottom: 20px;
+        }
+
+        .section {
+
+            margin-top: 25px;
+        }
+
+        .section h3 {
+
+            color: #166534;
+
+            border-bottom:
+                2px solid #dcfce7;
+
+            padding-bottom: 8px;
+        }
+
+        .section p {
+
+            line-height: 1.7;
+        }
+
+        .section ul {
+
+            line-height: 1.8;
+
+            padding-left: 25px;
+        }
+
+        .warning {
+
+            background: #fff7ed;
+
+            border-left:
+                5px solid #f97316;
+
+            padding: 15px;
+
+            border-radius: 8px;
+
+            margin-top: 20px;
+
+            color: #9a3412;
+        }
+
+        .prediction {
+
+            display: flex;
+
+            justify-content:
+                space-between;
+
+            padding: 10px 12px;
+
+            margin: 6px 0;
+
+            background: #f8fafc;
+
+            border-radius: 8px;
+        }
+
+        .loading {
+
+            display: none;
+
+            text-align: center;
+
+            color: #166534;
+
+            font-weight: bold;
+
+            margin-top: 15px;
+        }
+
+        .error {
+
+            display: none;
+
+            background: #fee2e2;
+
+            color: #991b1b;
+
+            padding: 15px;
+
+            border-radius: 8px;
+
+            margin-top: 15px;
+        }
+
+        .camera-box {
+
+            display: none;
+
+            text-align: center;
+
+            margin-top: 20px;
+        }
+
+        #camera {
+
+            width: 100%;
+
+            max-width: 500px;
+
+            border-radius: 12px;
+        }
+
+        .footer {
+
+            text-align: center;
+
+            color: #64748b;
+
+            font-size: 13px;
+
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+
+            .container {
+
+                width: 95%;
+
+                margin: 20px auto;
+            }
+
+            .card {
+
+                padding: 20px;
+            }
+
+            .plant-name {
+
+                font-size: 26px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>
+            🌿 Medicinal Plant Identification
+        </h1>
+
+        <p>
+            Identify medicinal plant images using
+            a Vision Transformer (ViT).
+        </p>
+
+    </div>
+
+
+    <!-- ================================================= -->
+    <!-- UPLOAD CARD -->
+    <!-- ================================================= -->
+
+    <div class="card">
+
+        <div class="upload-area">
+
+            <h2>
+                Identify a Plant
+            </h2>
+
+            <p>
+                Select a plant image or capture a
+                photo using your camera.
+            </p>
+
+            <input
+                type="file"
+                id="imageInput"
+                accept=".jpg,.jpeg,.png,.webp,image/*"
+            >
+
+            <br>
+
+            <button
+                type="button"
+                onclick="identifyPlant()"
+            >
+                🔍 Identify Plant
+            </button>
+
+            <button
+                type="button"
+                id="captureButton"
+                onclick="openCamera()"
+            >
+                📷 Capture Photo
+            </button>
+
+        </div>
+
+
+        <!-- CAMERA -->
+
+        <div
+            class="camera-box"
+            id="cameraBox"
+        >
+
+            <video
+                id="camera"
+                autoplay
+                playsinline
+            ></video>
+
+            <br>
+
+            <button
+                type="button"
+                onclick="capturePhoto()"
+            >
+                📸 Take Photo
+            </button>
+
+            <button
+                type="button"
+                onclick="closeCamera()"
+            >
+                ✖ Close Camera
+            </button>
+
+            <canvas
+                id="canvas"
+                style="display:none;"
+            ></canvas>
+
+        </div>
+
+
+        <!-- IMAGE PREVIEW -->
+
+        <div
+            class="preview"
+            id="preview"
+        >
+        </div>
+
+
+        <div
+            class="loading"
+            id="loading"
+        >
+            🌱 Analyzing plant image...
+        </div>
+
+
+        <div
+            class="error"
+            id="error"
+        >
+        </div>
+
+    </div>
+
+
+    <!-- ================================================= -->
+    <!-- RESULT -->
+    <!-- ================================================= -->
+
+    <div
+        class="card result"
+        id="result"
+    ><img
+    id="detectedPlantImage"
+    src=""
+    alt="Plant with YOLO detection box"
+    style="display:none; width:100%; max-width:500px; height:auto; margin:15px auto; border:2px solid red; border-radius:8px;"
+>
+
+        <h2
+            class="plant-name"
+            id="plantName"
+        >
+        </h2>
+
+
+        <div
+            class="scientific-name"
+            id="scientificName"
+        >
+        </div>
+
+
+        <div
+            class="confidence"
+            id="confidence"
+        >
+        </div>
+
+
+        <!-- WARNING -->
+
+        <div
+            class="warning"
+            id="warning"
+            style="display:none;"
+        >
+        </div>
+
+
+        <!-- DESCRIPTION -->
+
+        <div class="section">
+
+            <h3>
+                🌿 About the Plant
+            </h3>
+
+            <p id="description">
+            </p>
+
+        </div>
+
+
+        <!-- USES -->
+
+        <div class="section">
+
+            <h3>
+                🌱 Uses
+            </h3>
+
+            <ul id="uses">
+            </ul>
+
+        </div>
+
+
+        <!-- HOME REMEDIES -->
+
+        <div class="section">
+
+            <h3>
+                🏠 Traditional Home-Use Suggestions
+            </h3>
+
+            <ul id="homeRemedies">
+            </ul>
+
+        </div>
+
+
+        <!-- TOP PREDICTIONS -->
+
+        <div class="section">
+
+            <h3>
+                🔎 Other Possible Predictions
+            </h3>
+
+            <div id="topPredictions">
+            </div>
+
+        </div>
+
+
+        <!-- SAFETY -->
+
+        <div class="warning">
+
+            <strong>
+                ⚠️ Important:
+            </strong>
+
+            <p>
+                Plant identification and the
+                traditional suggestions shown here
+                are for educational purposes only.
+                They are not medical advice and should
+                not be used alone to decide whether a
+                plant is safe to consume or use
+                medicinally.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+
+        Vision Transformer based
+        Medicinal Plant Identification System
+
+    </div>
+
+</div>
+
+
+<script>
+
+let selectedFile = null;
+
+let cameraStream = null;
+
+
+// ========================================================
+// FILE SELECTION
+// ========================================================
+
+document
+    .getElementById("imageInput")
+    .addEventListener(
+        "change",
+        function(event) {
+
+            const file =
+                event.target.files[0];
+
+            if (!file) {
+
+                return;
+            }
+
+            selectedFile = file;
+
+            showPreview(file);
+
+        }
+    );
+
+// ========================================================
+// SHOW IMAGE PREVIEW
+// ========================================================
+
+function showPreview(file) {
+
+    const preview =
+        document.getElementById(
+            "preview"
+        );
+
+    const url =
+        URL.createObjectURL(file);
+
+    preview.innerHTML = `
+        <img
+            src="${url}"
+            alt="Selected plant image"
+        >
+    `;
+}
+
+
+// ========================================================
+// OPEN CAMERA
+// ========================================================
+
+async function openCamera() {
+
+    const cameraBox =
+        document.getElementById(
+            "cameraBox"
+        );
+
+    const video =
+        document.getElementById(
+            "camera"
+        );
+
+    try {
+
+        cameraStream =
+            await navigator.mediaDevices
+                .getUserMedia({
+                    video: {
+                        facingMode: "environment"
+                    },
+                    audio: false
+                });
+
+        video.srcObject =
+            cameraStream;
+
+        cameraBox.style.display =
+            "block";
+
+    } catch (error) {
+
+        showError(
+            "Unable to access the camera. " +
+            "Please allow camera permission " +
+            "or select an image instead."
+        );
+
+    }
+}
+
+
+// ========================================================
+// CAPTURE PHOTO
+// ========================================================
+
+function capturePhoto() {
+
+    const video =
+        document.getElementById(
+            "camera"
+        );
+
+    const canvas =
+        document.getElementById(
+            "canvas"
+        );
+
+    canvas.width =
+        video.videoWidth;
+
+    canvas.height =
+        video.videoHeight;
+
+    const context =
+        canvas.getContext("2d");
+
+    context.drawImage(
+        video,
+        0,
+        0,
+        canvas.width,
+        canvas.height
+    );
+
+    canvas.toBlob(
+        function(blob) {
+
+            selectedFile =
+                new File(
+                    [blob],
+                    "captured_plant.jpg",
+                    {
+                        type: "image/jpeg"
+                    }
+                );
+
+            showPreview(
+                selectedFile
+            );
+
+            closeCamera();
+
+        },
+        "image/jpeg",
+        0.95
+    );
+}
+
+
+// ========================================================
+// CLOSE CAMERA
+// ========================================================
+
+function closeCamera() {
+
+    if (cameraStream) {
+
+        cameraStream
+            .getTracks()
+            .forEach(
+                track =>
+                    track.stop()
+            );
+
+        cameraStream = null;
+    }
+
+    document
+        .getElementById(
+            "cameraBox"
+        )
+        .style.display = "none";
+}
+
+
+// ========================================================
+// IDENTIFY PLANT
+// ========================================================
+
+async function identifyPlant() {
+
+    const input =
+        document.getElementById(
+            "imageInput"
+        );
+
+    const file =
+        selectedFile ||
+        input.files[0];
+
+
+    if (!file) {
+
+        showError(
+            "Please select an image or capture a photo first."
+        );
+
+        return;
+    }
+
+
+    const formData =
+        new FormData();
+
+    formData.append(
+        "image",
+        file
+    );
+
+
+    hideError();
+
+    document
+        .getElementById(
+            "loading"
+        )
+        .style.display = "block";
+
+    document
+        .getElementById(
+            "result"
+        )
+        .style.display = "none";
+
+
+    try {
+
+        const response =
+            await fetch(
+                "/predict",
+                {
+                    method: "POST",
+                    body: formData
+                }
+            );
+
+
+        // ------------------------------------------------
+        // CHECK SERVER RESPONSE
+        // ------------------------------------------------
+
+        if (!response.ok) {
+
+            const text =
+                await response.text();
+
+            throw new Error(
+                text ||
+                "Server returned an error."
+            );
+        }
+
+
+        const data =
+            await response.json();
+
+
+        if (!data.success) {
+
+            throw new Error(
+                data.error ||
+                "Unable to identify the plant."
+            );
+        }
+
+
+        displayResult(
+            data.result,
+            data.image_url
+        );
+
+
+    } catch (error) {
+
+        console.error(
+            "Prediction error:",
+            error
+        );
+
+        showError(
+            "Unable to analyze the image. " +
+            "Please try again with a clear plant image."
+        );
+
+    } finally {
+
+        document
+            .getElementById(
+                "loading"
+            )
+            .style.display = "none";
+    }
+}
+
+
+// ========================================================
+// DISPLAY RESULT
+// ========================================================
+
+function displayResult(
+    result,
+    imageUrl
+) {
+
+    document
+        .getElementById(
+            "result"
+        )
+        .style.display = "block";
+
+    // Show the YOLO-annotated plant image.
+    const detectedImage = document.getElementById("detectedPlantImage");
+    if (detectedImage && imageUrl) {
+        detectedImage.src = imageUrl;
+        detectedImage.style.display = "block";
+    }
+
+    document
+        .getElementById(
+            "plantName"
+        )
+        .textContent =
+            result.plant_name;
+
+
+    document
+        .getElementById(
+            "scientificName"
+        )
+        .textContent =
+            result.scientific_name;
+
+
+    document
+        .getElementById(
+            "confidence"
+        )
+        .textContent =
+            "Confidence: " +
+            result.confidence +
+            "%";
+
+
+    // ------------------------------------------------
+    // DESCRIPTION
+    // ------------------------------------------------
+
+    document
+        .getElementById(
+            "description"
+        )
+        .textContent =
+            result.description ||
+            "Information not available.";
+
+
+    // ------------------------------------------------
+    // USES
+    // ------------------------------------------------
+
+    const usesElement =
+        document.getElementById(
+            "uses"
+        );
+
+    usesElement.innerHTML = "";
+
+
+    if (
+        result.uses &&
+        result.uses.length > 0
+    ) {
+
+        result.uses.forEach(
+            function(use) {
+
+                const li =
+                    document.createElement(
+                        "li"
+                    );
+
+                li.textContent =
+                    use;
+
+                usesElement.appendChild(
+                    li
+                );
+            }
+        );
+
+    } else {
+
+        const li =
+            document.createElement(
+                "li"
+            );
+
+        li.textContent =
+            "Information not available.";
+
+        usesElement.appendChild(
+            li
+        );
+    }
+
+
+    // ------------------------------------------------
+    // HOME REMEDIES
+    // ------------------------------------------------
+
+    const remediesElement =
+        document.getElementById(
+            "homeRemedies"
+        );
+
+    remediesElement.innerHTML = "";
+
+
+    if (
+        result.home_remedies &&
+        result.home_remedies.length > 0
+    ) {
+
+        result.home_remedies.forEach(
+            function(remedy) {
+
+                const li =
+                    document.createElement(
+                        "li"
+                    );
+
+                li.textContent =
+                    remedy;
+
+                remediesElement.appendChild(
+                    li
+                );
+            }
+        );
+
+    } else {
+
+        const li =
+            document.createElement(
+                "li"
+            );
+
+        li.textContent =
+            "No traditional suggestions available.";
+
+        remediesElement.appendChild(
+            li
+        );
+    }
+
+
+    // ------------------------------------------------
+    // WARNING
+    // ------------------------------------------------
+
+    const warning =
+        document.getElementById(
+            "warning"
+        );
+
+
+    if (
+        result.identification_warning
+    ) {
+
+        warning.textContent =
+            result.identification_warning;
+
+        warning.style.display =
+            "block";
+
+    } else {
+
+        warning.style.display =
+            "none";
+    }
+
+
+    // ------------------------------------------------
+    // TOP PREDICTIONS
+    // ------------------------------------------------
+
+    const topContainer =
+        document.getElementById(
+            "topPredictions"
+        );
+
+    topContainer.innerHTML = "";
+
+
+    if (
+        result.top_predictions
+    ) {
+
+        result.top_predictions.forEach(
+            function(prediction) {
+
+                const div =
+                    document.createElement(
+                        "div"
+                    );
+
+                div.className =
+                    "prediction";
+
+                div.innerHTML = `
+                    <span>
+                        ${prediction.plant}
+                    </span>
+
+                    <strong>
+                        ${prediction.confidence}%
+                    </strong>
+                `;
+
+                topContainer.appendChild(
+                    div
+                );
+            }
+        );
+    }
+
+
+    // ------------------------------------------------
+    // SCROLL TO RESULT
+    // ------------------------------------------------
+
+    document
+        .getElementById(
+            "result"
+        )
+        .scrollIntoView({
+            behavior: "smooth"
+        });
+}
+
+
+// ========================================================
+// ERROR
+// ========================================================
+
+function showError(message) {
+
+    const error =
+        document.getElementById(
+            "error"
+        );
+
+    error.textContent =
+        message;
+
+    error.style.display =
+        "block";
+}
+
+
+function hideError() {
+
+    document
+        .getElementById(
+            "error"
+        )
+        .style.display =
+        "none";
+}
+
+</script>
+
+{% if result %}
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const demoResult = {{ result | tojson }};
+    const demoImageUrl = {{ result.uploaded_image | tojson }};
+    displayResult(demoResult, demoImageUrl);
+});
+</script>
+{% endif %}
+
+</body>
+
+</html>

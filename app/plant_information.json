@@ -1,0 +1,69 @@
+{
+    "Aloevera": {
+        "common_name": "Aloe Vera",
+        "scientific_name": "Aloe vera",
+        "uses": [
+            "Traditionally used for skin care",
+            "Traditionally used in some digestive preparations"
+        ],
+        "traditional_remedy": "Aloe gel has traditionally been used topically for skin soothing."
+    },
+    "Amruta_Balli": {
+        "common_name": "Amrutha Balli",
+        "scientific_name": "Tinospora cordifolia",
+        "uses": [
+            "Traditionally used in Ayurvedic preparations"
+        ],
+        "traditional_remedy": "Traditionally prepared as a herbal decoction in some Ayurvedic practices."
+    },
+    "Betel": {
+        "common_name": "Betel",
+        "scientific_name": "Piper betle",
+        "uses": [
+            "Traditionally used in cultural and herbal practices"
+        ],
+        "traditional_remedy": "Betel leaves have traditionally been used in various household preparations."
+    },
+    "Castor": {
+        "common_name": "Castor",
+        "scientific_name": "Ricinus communis",
+        "uses": [
+            "Traditionally used for castor oil production"
+        ],
+        "traditional_remedy": "Castor oil has traditional uses, but medicinal use should be guided by a professional."
+    },
+    "Mint": {
+        "common_name": "Mint",
+        "scientific_name": "Mentha spicata",
+        "uses": [
+            "Traditionally used in food and herbal preparations"
+        ],
+        "traditional_remedy": "Mint leaves are traditionally used in herbal beverages."
+    },
+    "Pepper": {
+        "common_name": "Black Pepper",
+        "scientific_name": "Piper nigrum",
+        "uses": [
+            "Commonly used as a culinary spice",
+            "Traditionally used in herbal preparations"
+        ],
+        "traditional_remedy": "Black pepper is traditionally included in some warm herbal preparations."
+    },
+    "Wood_sorel": {
+        "common_name": "Wood Sorrel",
+        "scientific_name": "Oxalis corniculata",
+        "uses": [
+            "Traditionally used in some herbal practices"
+        ],
+        "traditional_remedy": "Traditionally used in selected local herbal preparations."
+    },
+    "Tulasi": {
+        "common_name": "Holy Basil",
+        "scientific_name": "Ocimum tenuiflorum",
+        "uses": [
+            "Traditionally used in Ayurvedic practices",
+            "Commonly used in herbal beverages"
+        ],
+        "traditional_remedy": "Tulasi leaves are traditionally used in herbal tea preparations."
+    }
+}

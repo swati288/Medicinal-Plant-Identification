@@ -1,0 +1,473 @@
+[
+  {
+    "plant": "Aloevera",
+    "filename": "Aloevera.jpg",
+    "predicted": "Aloevera",
+    "confidence": 77.38,
+    "scientific_name": "Aloe vera",
+    "description": "A succulent plant widely known for traditional and cosmetic uses.",
+    "uses": [
+      "Traditional skin-care preparations",
+      "Cosmetic products"
+    ]
+  },
+  {
+    "plant": "Lemon_grass",
+    "filename": "Lemon_grass.jpg",
+    "predicted": "Lemon_grass",
+    "confidence": 75.79,
+    "scientific_name": "Cymbopogon citratus",
+    "description": "An aromatic grass used in cooking and fragrances.",
+    "uses": [
+      "Culinary use",
+      "Aromatic products"
+    ]
+  },
+  {
+    "plant": "Bamboo",
+    "filename": "Bamboo.jpg",
+    "predicted": "Bamboo",
+    "confidence": 75.06,
+    "scientific_name": "Bambusoideae",
+    "description": "A group of fast-growing grasses.",
+    "uses": [
+      "Construction",
+      "Craft materials",
+      "Some edible shoots"
+    ]
+  },
+  {
+    "plant": "Wood_sorel",
+    "filename": "Wood_sorel.jpg",
+    "predicted": "Wood_sorel",
+    "confidence": 74.85,
+    "scientific_name": "Oxalis corniculata",
+    "description": "A small herbaceous plant found in many regions.",
+    "uses": [
+      "Traditional plant applications"
+    ]
+  },
+  {
+    "plant": "Honge",
+    "filename": "Honge.jpg",
+    "predicted": "Honge",
+    "confidence": 74.43,
+    "scientific_name": "Pongamia pinnata",
+    "description": "A tree valued for its seeds and oil.",
+    "uses": [
+      "Oil-related applications",
+      "Environmental applications"
+    ]
+  },
+  {
+    "plant": "Betel_Nut",
+    "filename": "Betel_Nut.jpg",
+    "predicted": "Betel_Nut",
+    "confidence": 73.95,
+    "scientific_name": "Areca catechu",
+    "description": "A palm cultivated for its seeds. Areca nut use carries serious health risks.",
+    "uses": [
+      "Commercial cultivation",
+      "Traditional cultural applications"
+    ]
+  },
+  {
+    "plant": "Pomegranate",
+    "filename": "Pomegranate.jpg",
+    "predicted": "Pomegranate",
+    "confidence": 73.88,
+    "scientific_name": "Punica granatum",
+    "description": "A fruit-bearing plant.",
+    "uses": [
+      "Fruit consumption",
+      "Food products"
+    ]
+  },
+  {
+    "plant": "Arali",
+    "filename": "Arali.jpg",
+    "predicted": "Arali",
+    "confidence": 73.86,
+    "scientific_name": "Nerium oleander",
+    "description": "An ornamental flowering plant. It is toxic if ingested.",
+    "uses": [
+      "Ornamental gardening"
+    ]
+  },
+  {
+    "plant": "Castor",
+    "filename": "Castor.jpg",
+    "predicted": "Castor",
+    "confidence": 73.68,
+    "scientific_name": "Ricinus communis",
+    "description": "A plant cultivated for castor oil. Its seeds contain highly toxic ricin.",
+    "uses": [
+      "Processed castor oil",
+      "Industrial applications"
+    ]
+  },
+  {
+    "plant": "Insulin",
+    "filename": "Insulin.jpg",
+    "predicted": "Insulin",
+    "confidence": 72.9,
+    "scientific_name": "Chamaecostus cuspidatus",
+    "description": "A plant commonly called the insulin plant. It is not a substitute for diabetes treatment.",
+    "uses": [
+      "Ornamental growing",
+      "Traditional plant applications"
+    ]
+  },
+  {
+    "plant": "Mint",
+    "filename": "Mint.jpg",
+    "predicted": "Mint",
+    "confidence": 72.51,
+    "scientific_name": "Mentha",
+    "description": "An aromatic herb.",
+    "uses": [
+      "Culinary use",
+      "Beverages"
+    ]
+  },
+  {
+    "plant": "Jasmine",
+    "filename": "Jasmine.jpg",
+    "predicted": "Jasmine",
+    "confidence": 72.19,
+    "scientific_name": "Jasminum",
+    "description": "A fragrant flowering plant.",
+    "uses": [
+      "Perfume",
+      "Ornamental and cultural uses"
+    ]
+  },
+  {
+    "plant": "Sapota",
+    "filename": "Sapota.jpg",
+    "predicted": "Sapota",
+    "confidence": 72.11,
+    "scientific_name": "Manilkara zapota",
+    "description": "A tropical fruit tree also known as chikoo.",
+    "uses": [
+      "Fruit consumption",
+      "Food preparations"
+    ]
+  },
+  {
+    "plant": "Ashoka",
+    "filename": "Ashoka.jpg",
+    "predicted": "Ashoka",
+    "confidence": 72.01,
+    "scientific_name": "Saraca asoca",
+    "description": "A traditional medicinal and ornamental tree.",
+    "uses": [
+      "Traditional herbal preparations",
+      "Ornamental planting"
+    ]
+  },
+  {
+    "plant": "Pappaya",
+    "filename": "Pappaya.jpg",
+    "predicted": "Pappaya",
+    "confidence": 71.97,
+    "scientific_name": "Carica papaya",
+    "description": "A tropical fruit-bearing plant.",
+    "uses": [
+      "Fruit consumption",
+      "Food preparations"
+    ]
+  },
+  {
+    "plant": "Geranium",
+    "filename": "Geranium.jpg",
+    "predicted": "Geranium",
+    "confidence": 71.83,
+    "scientific_name": "Pelargonium",
+    "description": "A group of flowering plants grown as ornamentals.",
+    "uses": [
+      "Ornamental gardening",
+      "Aromatic products"
+    ]
+  },
+  {
+    "plant": "Rose",
+    "filename": "Rose.jpg",
+    "predicted": "Rose",
+    "confidence": 71.75,
+    "scientific_name": "Rosa",
+    "description": "A widely cultivated flowering plant.",
+    "uses": [
+      "Ornamental gardening",
+      "Perfume and cosmetic products"
+    ]
+  },
+  {
+    "plant": "Curry_Leaf",
+    "filename": "Curry_Leaf.jpg",
+    "predicted": "Curry_Leaf",
+    "confidence": 71.38,
+    "scientific_name": "Murraya koenigii",
+    "description": "An aromatic plant commonly used in South Asian cooking.",
+    "uses": [
+      "Culinary use",
+      "Traditional preparations"
+    ]
+  },
+  {
+    "plant": "Avacado",
+    "filename": "Avacado.jpg",
+    "predicted": "Avacado",
+    "confidence": 71.31,
+    "scientific_name": "Persea americana",
+    "description": "A fruit-bearing tree.",
+    "uses": [
+      "Fruit used as food",
+      "Food and cosmetic products"
+    ]
+  },
+  {
+    "plant": "Neem",
+    "filename": "Neem.jpg",
+    "predicted": "Neem",
+    "confidence": 71.13,
+    "scientific_name": "Azadirachta indica",
+    "description": "A tree widely known for traditional and agricultural applications.",
+    "uses": [
+      "Personal-care products",
+      "Agricultural applications"
+    ]
+  },
+  {
+    "plant": "Nagadali",
+    "filename": "Nagadali.jpg",
+    "predicted": "Nagadali",
+    "confidence": 71.11,
+    "scientific_name": "Jatropha curcas",
+    "description": "A tropical plant whose seeds can be toxic.",
+    "uses": [
+      "Oil-related applications",
+      "Industrial research"
+    ]
+  },
+  {
+    "plant": "Nithyapushpa",
+    "filename": "Nithyapushpa.jpg",
+    "predicted": "Nithyapushpa",
+    "confidence": 70.9,
+    "scientific_name": "Catharanthus roseus",
+    "description": "A flowering plant also known as periwinkle. It contains potent compounds and is not safe for self-medication.",
+    "uses": [
+      "Ornamental gardening",
+      "Pharmaceutical research"
+    ]
+  },
+  {
+    "plant": "Lemon",
+    "filename": "Lemon.jpg",
+    "predicted": "Lemon",
+    "confidence": 70.61,
+    "scientific_name": "Citrus limon",
+    "description": "A citrus tree cultivated for its fruit.",
+    "uses": [
+      "Food and beverages",
+      "Flavoring"
+    ]
+  },
+  {
+    "plant": "Raktachandini",
+    "filename": "Raktachandini.jpg",
+    "predicted": "Raktachandini",
+    "confidence": 69.92,
+    "scientific_name": "Pterocarpus santalinus",
+    "description": "A tree valued for its red heartwood.",
+    "uses": [
+      "Wood and cultural applications"
+    ]
+  },
+  {
+    "plant": "Ekka",
+    "filename": "Ekka.jpg",
+    "predicted": "Ekka",
+    "confidence": 69.8,
+    "scientific_name": "Calotropis gigantea",
+    "description": "A flowering plant with toxic milky sap.",
+    "uses": [
+      "Ornamental and cultural applications"
+    ]
+  },
+  {
+    "plant": "Pepper",
+    "filename": "Pepper.jpg",
+    "predicted": "Pepper",
+    "confidence": 69.68,
+    "scientific_name": "Piper nigrum",
+    "description": "A climbing vine cultivated for black pepper.",
+    "uses": [
+      "Food seasoning",
+      "Culinary applications"
+    ]
+  },
+  {
+    "plant": "Ashwagandha",
+    "filename": "Ashwagandha.jpg",
+    "predicted": "Ashwagandha",
+    "confidence": 69.41,
+    "scientific_name": "Withania somnifera",
+    "description": "A herb used in traditional Ayurvedic practices.",
+    "uses": [
+      "Traditional herbal formulations"
+    ]
+  },
+  {
+    "plant": "Doddapatre",
+    "filename": "Doddapatre.jpg",
+    "predicted": "Doddapatre",
+    "confidence": 69.28,
+    "scientific_name": "Coleus amboinicus",
+    "description": "An aromatic herb used in South Indian households.",
+    "uses": [
+      "Culinary applications",
+      "Traditional preparations"
+    ]
+  },
+  {
+    "plant": "Amla",
+    "filename": "Amla.jpg",
+    "predicted": "Amla",
+    "confidence": 69.25,
+    "scientific_name": "Phyllanthus emblica",
+    "description": "A fruit-bearing plant known as Indian gooseberry.",
+    "uses": [
+      "Food preparations",
+      "Traditional herbal preparations"
+    ]
+  },
+  {
+    "plant": "Basale",
+    "filename": "Basale.jpg",
+    "predicted": "Basale",
+    "confidence": 68.87,
+    "scientific_name": "Basella alba",
+    "description": "A leafy vegetable grown in tropical regions.",
+    "uses": [
+      "Leafy vegetable",
+      "Food preparations"
+    ]
+  },
+  {
+    "plant": "Brahmi",
+    "filename": "Brahmi.jpg",
+    "predicted": "Brahmi",
+    "confidence": 68.55,
+    "scientific_name": "Bacopa monnieri",
+    "description": "A herb traditionally used in Ayurveda.",
+    "uses": [
+      "Traditional herbal preparations"
+    ]
+  },
+  {
+    "plant": "Gauva",
+    "filename": "Gauva.jpg",
+    "predicted": "Gauva",
+    "confidence": 68.47,
+    "scientific_name": "Psidium guajava",
+    "description": "A tropical fruit tree known as guava.",
+    "uses": [
+      "Fruit consumption",
+      "Food preparations"
+    ]
+  },
+  {
+    "plant": "Hibiscus",
+    "filename": "Hibiscus.jpg",
+    "predicted": "Hibiscus",
+    "confidence": 67.8,
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "description": "A flowering ornamental plant.",
+    "uses": [
+      "Ornamental gardening",
+      "Traditional preparations"
+    ]
+  },
+  {
+    "plant": "Tulasi",
+    "filename": "Tulasi.jpg",
+    "predicted": "Tulasi",
+    "confidence": 67.21,
+    "scientific_name": "Ocimum tenuiflorum",
+    "description": "A plant known as holy basil, with cultural and traditional uses.",
+    "uses": [
+      "Cultural and religious use",
+      "Traditional preparations"
+    ]
+  },
+  {
+    "plant": "Betel",
+    "filename": "Betel.jpg",
+    "predicted": "Betel",
+    "confidence": 64.55,
+    "scientific_name": "Piper betle",
+    "description": "A climbing vine with leaves traditionally used in South Asia.",
+    "uses": [
+      "Cultural and traditional preparations"
+    ]
+  },
+  {
+    "plant": "Nooni",
+    "filename": "Nooni.jpg",
+    "predicted": "Nooni",
+    "confidence": 64.17,
+    "scientific_name": "Morinda citrifolia",
+    "description": "A tropical plant known as noni.",
+    "uses": [
+      "Traditional food and beverage preparations"
+    ]
+  },
+  {
+    "plant": "Ganike",
+    "filename": "Ganike.jpg",
+    "predicted": "Ganike",
+    "confidence": 62.28,
+    "scientific_name": "Solanum americanum",
+    "description": "A herbaceous plant found in tropical regions.",
+    "uses": [
+      "Traditional plant applications"
+    ]
+  },
+  {
+    "plant": "Henna",
+    "filename": "Henna.jpg",
+    "predicted": "Henna",
+    "confidence": 60.91,
+    "scientific_name": "Lawsonia inermis",
+    "description": "A plant traditionally used to produce natural dye.",
+    "uses": [
+      "Natural dye",
+      "Traditional body art"
+    ]
+  },
+  {
+    "plant": "Mango",
+    "filename": "Mango.jpg",
+    "predicted": "Mango",
+    "confidence": 60.28,
+    "scientific_name": "Mangifera indica",
+    "description": "A tropical fruit tree.",
+    "uses": [
+      "Fruit consumption",
+      "Food products"
+    ]
+  },
+  {
+    "plant": "Amruta_Balli",
+    "filename": "Amruta_Balli.jpg",
+    "predicted": "Amruta_Balli",
+    "confidence": 53.31,
+    "scientific_name": "Tinospora cordifolia",
+    "description": "A climbing plant traditionally used in Ayurveda.",
+    "uses": [
+      "Traditional Ayurvedic preparations"
+    ]
+  }
+]

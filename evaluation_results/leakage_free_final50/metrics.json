@@ -1,0 +1,11 @@
+{
+  "result_type": "leakage_free_validation",
+  "checkpoint": "models/vit/leakage_free/best_vit_medicinal_plants_leakage_free.pth",
+  "split_manifest": "data_splits/clean_split_seed42.json",
+  "validation_images": 1183,
+  "accuracy_percent": 99.23922231614539,
+  "macro_precision_percent": 99.23608911862854,
+  "macro_recall_percent": 99.25695968493521,
+  "macro_f1_percent": 99.22672372431364,
+  "comparison_note": "This clean-split result is distinct from the original checkpoint's recorded 99.84% validation accuracy."
+}

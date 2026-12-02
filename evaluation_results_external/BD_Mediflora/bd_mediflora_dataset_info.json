@@ -1,0 +1,21 @@
+{
+    "dataset": "BD-MediFlora-22",
+    "dataset_path": "/kaggle/input/datasets/tasjianhossain/a-22-medicinal-plant-leaf-dataset/BD-MediFlora-22 A 22-Species Medicinal Plant Leaf/BD-MediFlora-22",
+    "total_evaluated_images": 785,
+    "classes": [
+        "Gauva",
+        "Lemon",
+        "Tulasi",
+        "Hibiscus",
+        "Neem",
+        "Henna"
+    ],
+    "images_per_class": {
+        "Tulasi": 156,
+        "Henna": 136,
+        "Neem": 131,
+        "Lemon": 131,
+        "Gauva": 128,
+        "Hibiscus": 103
+    }
+}

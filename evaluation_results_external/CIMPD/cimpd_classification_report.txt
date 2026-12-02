@@ -1,0 +1,16 @@
+              precision    recall  f1-score   support
+
+      Ashoka       0.48      0.72      0.57       346
+      Bamboo       0.00      0.00      0.00       102
+  Curry_Leaf       0.00      0.00      0.00       600
+       Gauva       0.00      0.00      0.00       188
+    Hibiscus       0.00      0.00      0.00       166
+       Lemon       0.00      0.00      0.00       171
+        Mint       1.00      0.65      0.79       239
+     Pappaya       0.00      0.00      0.00       104
+        Rose       0.00      0.00      0.00       204
+      Tulasi       0.53      0.05      0.09       554
+
+   micro avg       0.59      0.16      0.25      2674
+   macro avg       0.20      0.14      0.15      2674
+weighted avg       0.26      0.16      0.16      2674

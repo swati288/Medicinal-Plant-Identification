@@ -1,0 +1,72 @@
+{
+    "experiment": "CIMPD External Evaluation",
+    "model": "Vision Transformer",
+    "source_dataset": "Indian Medicinal Plant Image Dataset",
+    "source_dataset_classes": 40,
+    "external_dataset": "Central India Medicinal Plant Dataset (CIMPD)",
+    "classes_evaluated": [
+        "Ashoka",
+        "Bamboo",
+        "Curry_Leaf",
+        "Gauva",
+        "Hibiscus",
+        "Lemon",
+        "Mint",
+        "Pappaya",
+        "Rose",
+        "Tulasi"
+    ],
+    "number_of_classes_evaluated": 10,
+    "number_of_external_images": 2674,
+    "external_test_loss": 3.391832357390924,
+    "accuracy": 0.1611817501869858,
+    "precision_weighted": 0.26078225689436374,
+    "recall_weighted": 0.1611817501869858,
+    "f1_weighted": 0.16371940681432415,
+    "accuracy_percent": 16.11817501869858,
+    "precision_percent": 26.078225689436373,
+    "recall_percent": 16.11817501869858,
+    "f1_percent": 16.371940681432413,
+    "augmentation": "None applied during external evaluation",
+    "class_mapping": {
+        "Ashoka": [
+            "Ashok.H",
+            "Ashok.U"
+        ],
+        "Bamboo": [
+            "Bamboo.U"
+        ],
+        "Curry_Leaf": [
+            "Curry.H",
+            "Curry.U",
+            "curry.H"
+        ],
+        "Gauva": [
+            "Guava.H",
+            "Guava.U"
+        ],
+        "Hibiscus": [
+            "Hibiscus.U",
+            "hibiscus.H",
+            "hibiscus.U"
+        ],
+        "Lemon": [
+            "Lemon.H",
+            "Lemon.U"
+        ],
+        "Mint": [
+            "Mint.H"
+        ],
+        "Pappaya": [
+            "Papaya.H"
+        ],
+        "Rose": [
+            "Rose.H",
+            "Rose.U"
+        ],
+        "Tulasi": [
+            "Tulsi.H",
+            "Tulsi.U"
+        ]
+    }
+}

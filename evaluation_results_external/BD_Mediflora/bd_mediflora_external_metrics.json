@@ -1,0 +1,47 @@
+{
+    "experiment": "BD-MediFlora-22 External Evaluation",
+    "model": "Vision Transformer",
+    "source_dataset": "Indian Medicinal Plant Image Dataset",
+    "source_dataset_classes": 40,
+    "external_dataset": "BD-MediFlora-22",
+    "classes_evaluated": [
+        "Gauva",
+        "Lemon",
+        "Tulasi",
+        "Hibiscus",
+        "Neem",
+        "Henna"
+    ],
+    "number_of_classes_evaluated": 6,
+    "number_of_external_images": 785,
+    "external_test_loss": 3.455781008483498,
+    "accuracy": 0.07898089171974522,
+    "precision_weighted": 0.3157360686023106,
+    "recall_weighted": 0.07898089171974522,
+    "f1_weighted": 0.11787630064480768,
+    "accuracy_percent": 7.898089171974522,
+    "precision_percent": 31.573606860231063,
+    "recall_percent": 7.898089171974522,
+    "f1_percent": 11.787630064480767,
+    "augmentation": "None applied during external evaluation",
+    "class_mapping": {
+        "Gauva": [
+            "Guava"
+        ],
+        "Lemon": [
+            "Lemon"
+        ],
+        "Tulasi": [
+            "Holy Basil"
+        ],
+        "Hibiscus": [
+            "China Rose"
+        ],
+        "Neem": [
+            "Neem"
+        ],
+        "Henna": [
+            "Henna"
+        ]
+    }
+}

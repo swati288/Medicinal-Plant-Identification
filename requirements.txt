@@ -1,0 +1,8 @@
+Flask
+Werkzeug
+torch
+torchvision
+transformers
+Pillow
+numpy
+scikit-learn
